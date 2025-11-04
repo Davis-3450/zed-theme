@@ -1,0 +1,1369 @@
+{
+  "$schema": "https://zed.dev/schema/themes/v0.2.0.json",
+  "name": "Dark (placeholder)",
+  "author": "John Doe",
+  "themes": [
+    {
+      "name": "Light (placeholder)",
+      "appearance": "light",
+      "style": {
+        "accents": [],
+        "background.appearance": "opaque",
+        "border": "",
+        "border.variant": "",
+        "border.focused": "",
+        "border.selected": "",
+        "border.transparent": "",
+        "border.disabled": "",
+        "elevated_surface.background": "",
+        "surface.background": "",
+        "background": "",
+        "element.background": "",
+        "element.hover": "",
+        "element.active": "",
+        "element.selected": "",
+        "element.disabled": "",
+        "drop_target.background": "",
+        "ghost_element.background": "",
+        "ghost_element.hover": "",
+        "ghost_element.active": "",
+        "ghost_element.selected": "",
+        "ghost_element.disabled": "",
+        "text": "",
+        "icon": "",
+        "status_bar.background": "",
+        "title_bar.background": "",
+        "title_bar.inactive_background": "",
+        "toolbar.background": "",
+        "tab_bar.background": "",
+        "tab.inactive_background": "",
+        "tab.active_background": "",
+        "search.match_background": "",
+        "panel.background": "",
+        "panel.focused_border": "",
+        "panel.indent_guide": "",
+        "panel.indent_guide_active": "",
+        "panel.indent_guide_hover": "",
+        "panel.overlay_background": "",
+        "pane.focused_border": "",
+        "pane_group.border": "",
+        "scrollbar.thumb.background": "",
+        "scrollbar.thumb.hover_background": "",
+        "scrollbar.thumb.border": "",
+        "scrollbar.track.background": null,
+        "scrollbar.track.border": "",
+        "editor.foreground": "",
+        "editor.background": "",
+        "editor.gutter.background": "",
+        "editor.subheader.background": "",
+        "editor.active_line.background": "",
+        "editor.highlighted_line.background": null,
+        "editor.line_number": "",
+        "editor.active_line_number": "",
+        "editor.invisible": "",
+        "editor.wrap_guide": "",
+        "editor.active_wrap_guide": "",
+        "editor.document_highlight.bracket_background": "",
+        "editor.document_highlight.read_background": "",
+        "editor.document_highlight.write_background": "",
+        "editor.indent_guide": "",
+        "editor.indent_guide_active": "",
+        "terminal.background": "",
+        "terminal.ansi.background": "",
+        "terminal.foreground": "",
+        "terminal.dim_foreground": "",
+        "terminal.bright_foreground": "",
+        "terminal.ansi.black": "",
+        "terminal.ansi.red": "",
+        "terminal.ansi.green": "",
+        "terminal.ansi.yellow": "",
+        "terminal.ansi.blue": "",
+        "terminal.ansi.magenta": "",
+        "terminal.ansi.cyan": "",
+        "terminal.ansi.white": "",
+        "terminal.ansi.bright_black": "",
+        "terminal.ansi.bright_red": "",
+        "terminal.ansi.bright_green": "",
+        "terminal.ansi.bright_yellow": "",
+        "terminal.ansi.bright_blue": "",
+        "terminal.ansi.bright_magenta": "",
+        "terminal.ansi.bright_cyan": "",
+        "terminal.ansi.bright_white": "",
+        "terminal.ansi.dim_black": "",
+        "terminal.ansi.dim_red": "",
+        "terminal.ansi.dim_green": "",
+        "terminal.ansi.dim_yellow": "",
+        "terminal.ansi.dim_blue": "",
+        "terminal.ansi.dim_magenta": "",
+        "terminal.ansi.dim_cyan": "",
+        "terminal.ansi.dim_white": "",
+        "link_text.hover": "",
+        "conflict": "",
+        "conflict.border": "",
+        "conflict.background": "",
+        "created": "",
+        "created.border": "",
+        "created.background": "",
+        "deleted": "",
+        "deleted.border": "",
+        "deleted.background": "",
+        "hidden": "",
+        "hidden.border": "",
+        "hidden.background": "",
+        "hint": "",
+        "hint.border": "",
+        "hint.background": "",
+        "ignored": "",
+        "ignored.border": "",
+        "ignored.background": "",
+        "modified": "",
+        "modified.border": "",
+        "modified.background": "",
+        "predictive": "",
+        "predictive.border": "",
+        "predictive.background": "",
+        "renamed": "",
+        "renamed.border": "",
+        "renamed.background": "",
+        "info": "",
+        "info.border": "",
+        "info.background": "",
+        "warning": "",
+        "warning.border": "",
+        "warning.background": "",
+        "error": "",
+        "error.border": "",
+        "error.background": "",
+        "success": "",
+        "success.border": "",
+        "success.background": "",
+        "unreachable": "",
+        "players": [
+          {
+            "cursor": "",
+            "selection": "",
+            "background": ""
+          },
+          {
+            "cursor": "",
+            "selection": "",
+            "background": ""
+          },
+          {
+            "cursor": "",
+            "selection": "",
+            "background": ""
+          },
+          {
+            "cursor": "",
+            "selection": "",
+            "background": ""
+          }
+        ],
+        "version_control.added": "",
+        "version_control.added_background": "",
+        "version_control.deleted": "",
+        "version_control.deleted_background": "",
+        "version_control.modified": "",
+        "version_control.modified_background": "",
+        "version_control.renamed": "",
+        "version_control.conflict": "",
+        "version_control.conflict_background": "",
+        "version_control.ignored": "",
+        "syntax": {
+          "variable": {
+            "color": "",
+            "font_style": null,
+            "font_weight": null
+          },
+          "variable.builtin": {
+            "color": "",
+            "font_style": null,
+            "font_weight": null
+          },
+          "variable.parameter": {
+            "color": "",
+            "font_style": null,
+            "font_weight": null
+          },
+          "variable.member": {
+            "color": "",
+            "font_style": null,
+            "font_weight": null
+          },
+          "variable.special": {
+            "color": "",
+            "font_style": "italic",
+            "font_weight": null
+          },
+          "constant": {
+            "color": "",
+            "font_style": null,
+            "font_weight": null
+          },
+          "constant.builtin": {
+            "color": "",
+            "font_style": null,
+            "font_weight": null
+          },
+          "constant.macro": {
+            "color": "",
+            "font_style": null,
+            "font_weight": null
+          },
+          "module": {
+            "color": "",
+            "font_style": "italic",
+            "font_weight": null
+          },
+          "label": {
+            "color": "",
+            "font_style": null,
+            "font_weight": null
+          },
+          "string": {
+            "color": "",
+            "font_style": null,
+            "font_weight": null
+          },
+          "string.documentation": {
+            "color": "",
+            "font_style": null,
+            "font_weight": null
+          },
+          "string.regexp": {
+            "color": "",
+            "font_style": null,
+            "font_weight": null
+          },
+          "string.escape": {
+            "color": "",
+            "font_style": null,
+            "font_weight": null
+          },
+          "string.special": {
+            "color": "",
+            "font_style": null,
+            "font_weight": null
+          },
+          "string.special.path": {
+            "color": "",
+            "font_style": null,
+            "font_weight": null
+          },
+          "string.special.symbol": {
+            "color": "",
+            "font_style": null,
+            "font_weight": null
+          },
+          "string.special.url": {
+            "color": "",
+            "font_style": "italic",
+            "font_weight": null
+          },
+          "character": {
+            "color": "",
+            "font_style": null,
+            "font_weight": null
+          },
+          "character.special": {
+            "color": "",
+            "font_style": null,
+            "font_weight": null
+          },
+          "boolean": {
+            "color": "",
+            "font_style": null,
+            "font_weight": null
+          },
+          "number": {
+            "color": "",
+            "font_style": null,
+            "font_weight": null
+          },
+          "number.float": {
+            "color": "",
+            "font_style": null,
+            "font_weight": null
+          },
+          "type": {
+            "color": "",
+            "font_style": null,
+            "font_weight": null
+          },
+          "type.builtin": {
+            "color": "",
+            "font_style": "italic",
+            "font_weight": null
+          },
+          "type.definition": {
+            "color": "",
+            "font_style": null,
+            "font_weight": null
+          },
+          "type.interface": {
+            "color": "",
+            "font_style": "italic",
+            "font_weight": null
+          },
+          "type.super": {
+            "color": "",
+            "font_style": "italic",
+            "font_weight": null
+          },
+          "attribute": {
+            "color": "",
+            "font_style": null,
+            "font_weight": null
+          },
+          "property": {
+            "color": "",
+            "font_style": null,
+            "font_weight": null
+          },
+          "function": {
+            "color": "",
+            "font_style": null,
+            "font_weight": null
+          },
+          "function.builtin": {
+            "color": "",
+            "font_style": null,
+            "font_weight": null
+          },
+          "function.call": {
+            "color": "",
+            "font_style": null,
+            "font_weight": null
+          },
+          "function.macro": {
+            "color": "",
+            "font_style": null,
+            "font_weight": null
+          },
+          "function.method": {
+            "color": "",
+            "font_style": null,
+            "font_weight": null
+          },
+          "function.method.call": {
+            "color": "",
+            "font_style": null,
+            "font_weight": null
+          },
+          "constructor": {
+            "color": "",
+            "font_style": null,
+            "font_weight": null
+          },
+          "operator": {
+            "color": "",
+            "font_style": null,
+            "font_weight": null
+          },
+          "keyword": {
+            "color": "",
+            "font_style": null,
+            "font_weight": null
+          },
+          "keyword.modifier": {
+            "color": "",
+            "font_style": null,
+            "font_weight": null
+          },
+          "keyword.type": {
+            "color": "",
+            "font_style": null,
+            "font_weight": null
+          },
+          "keyword.coroutine": {
+            "color": "",
+            "font_style": null,
+            "font_weight": null
+          },
+          "keyword.function": {
+            "color": "",
+            "font_style": null,
+            "font_weight": null
+          },
+          "keyword.operator": {
+            "color": "",
+            "font_style": null,
+            "font_weight": null
+          },
+          "keyword.import": {
+            "color": "",
+            "font_style": null,
+            "font_weight": null
+          },
+          "keyword.repeat": {
+            "color": "",
+            "font_style": null,
+            "font_weight": null
+          },
+          "keyword.return": {
+            "color": "",
+            "font_style": null,
+            "font_weight": null
+          },
+          "keyword.debug": {
+            "color": "",
+            "font_style": null,
+            "font_weight": null
+          },
+          "keyword.exception": {
+            "color": "",
+            "font_style": null,
+            "font_weight": null
+          },
+          "keyword.conditional": {
+            "color": "",
+            "font_style": null,
+            "font_weight": null
+          },
+          "keyword.conditional.ternary": {
+            "color": "",
+            "font_style": null,
+            "font_weight": null
+          },
+          "keyword.directive": {
+            "color": "",
+            "font_style": null,
+            "font_weight": null
+          },
+          "keyword.directive.define": {
+            "color": "",
+            "font_style": null,
+            "font_weight": null
+          },
+          "keyword.export": {
+            "color": "",
+            "font_style": null,
+            "font_weight": null
+          },
+          "punctuation": {
+            "color": "",
+            "font_style": null,
+            "font_weight": null
+          },
+          "punctuation.delimiter": {
+            "color": "",
+            "font_style": null,
+            "font_weight": null
+          },
+          "punctuation.bracket": {
+            "color": "",
+            "font_style": null,
+            "font_weight": null
+          },
+          "punctuation.special": {
+            "color": "",
+            "font_style": null,
+            "font_weight": null
+          },
+          "punctuation.special.symbol": {
+            "color": "",
+            "font_style": null,
+            "font_weight": null
+          },
+          "punctuation.list_marker": {
+            "color": "",
+            "font_style": null,
+            "font_weight": null
+          },
+          "comment": {
+            "color": "",
+            "font_style": "italic",
+            "font_weight": null
+          },
+          "comment.doc": {
+            "color": "",
+            "font_style": "italic",
+            "font_weight": null
+          },
+          "comment.documentation": {
+            "color": "",
+            "font_style": "italic",
+            "font_weight": null
+          },
+          "comment.error": {
+            "color": "",
+            "font_style": "italic",
+            "font_weight": null
+          },
+          "comment.warning": {
+            "color": "",
+            "font_style": "italic",
+            "font_weight": null
+          },
+          "comment.hint": {
+            "color": "",
+            "font_style": "italic",
+            "font_weight": null
+          },
+          "comment.todo": {
+            "color": "",
+            "font_style": "italic",
+            "font_weight": null
+          },
+          "comment.note": {
+            "color": "",
+            "font_style": "italic",
+            "font_weight": null
+          },
+          "diff.plus": {
+            "color": "",
+            "font_style": null,
+            "font_weight": null
+          },
+          "diff.minus": {
+            "color": "",
+            "font_style": null,
+            "font_weight": null
+          },
+          "tag": {
+            "color": "",
+            "font_style": null,
+            "font_weight": null
+          },
+          "tag.attribute": {
+            "color": "",
+            "font_style": "italic",
+            "font_weight": null
+          },
+          "tag.delimiter": {
+            "color": "",
+            "font_style": null,
+            "font_weight": null
+          },
+          "parameter": {
+            "color": "",
+            "font_style": null,
+            "font_weight": null
+          },
+          "field": {
+            "color": "",
+            "font_style": null,
+            "font_weight": null
+          },
+          "namespace": {
+            "color": "",
+            "font_style": "italic",
+            "font_weight": null
+          },
+          "float": {
+            "color": "",
+            "font_style": null,
+            "font_weight": null
+          },
+          "symbol": {
+            "color": "",
+            "font_style": null,
+            "font_weight": null
+          },
+          "string.regex": {
+            "color": "",
+            "font_style": null,
+            "font_weight": null
+          },
+          "text": {
+            "color": "",
+            "font_style": null,
+            "font_weight": null
+          },
+          "emphasis.strong": {
+            "color": "",
+            "font_style": null,
+            "font_weight": 700
+          },
+          "emphasis": {
+            "color": "",
+            "font_style": "italic",
+            "font_weight": null
+          },
+          "embedded": {
+            "color": "",
+            "font_style": null,
+            "font_weight": null
+          },
+          "text.literal": {
+            "color": "",
+            "font_style": null,
+            "font_weight": null
+          },
+          "concept": {
+            "color": "",
+            "font_style": null,
+            "font_weight": null
+          },
+          "enum": {
+            "color": "",
+            "font_style": null,
+            "font_weight": 700
+          },
+          "function.decorator": {
+            "color": "",
+            "font_style": null,
+            "font_weight": null
+          },
+          "type.class.definition": {
+            "color": "",
+            "font_style": null,
+            "font_weight": 700
+          },
+          "hint": {
+            "color": "",
+            "font_style": "italic",
+            "font_weight": null
+          },
+          "link_text": {
+            "color": "",
+            "font_style": null,
+            "font_weight": null
+          },
+          "link_uri": {
+            "color": "",
+            "font_style": "italic",
+            "font_weight": null
+          },
+          "parent": {
+            "color": "",
+            "font_style": null,
+            "font_weight": null
+          },
+          "predictive": {
+            "color": "",
+            "font_style": null,
+            "font_weight": null
+          },
+          "predoc": {
+            "color": "",
+            "font_style": null,
+            "font_weight": null
+          },
+          "primary": {
+            "color": "",
+            "font_style": null,
+            "font_weight": null
+          },
+          "tag.doctype": {
+            "color": "",
+            "font_style": null,
+            "font_weight": null
+          },
+          "string.doc": {
+            "color": "",
+            "font_style": "italic",
+            "font_weight": null
+          },
+          "title": {
+            "color": "",
+            "font_style": null,
+            "font_weight": 800
+          },
+          "variant": {
+            "color": "",
+            "font_style": null,
+            "font_weight": null
+          }
+        }
+      }
+    },
+    {
+      "name": "Dark (placeholder)",
+      "appearance": "dark",
+      "style": {
+        "accents": ["", "", "", "", "", "", ""],
+        "background.appearance": "opaque",
+        "border": "",
+        "border.variant": "",
+        "border.focused": "",
+        "border.selected": "",
+        "border.transparent": "",
+        "border.disabled": "",
+        "elevated_surface.background": "",
+        "surface.background": "",
+        "background": "",
+        "element.background": "",
+        "element.hover": "",
+        "element.active": "",
+        "element.selected": "",
+        "element.disabled": "",
+        "drop_target.background": "",
+        "ghost_element.background": "",
+        "ghost_element.hover": "",
+        "ghost_element.active": "",
+        "ghost_element.selected": "",
+        "ghost_element.disabled": "",
+        "text": "",
+        "text.muted": "",
+        "text.placeholder": "",
+        "text.disabled": "",
+        "text.accent": "",
+        "icon": "",
+        "icon.muted": "",
+        "icon.disabled": "",
+        "icon.placeholder": "",
+        "icon.accent": "",
+        "status_bar.background": "",
+        "title_bar.background": "",
+        "title_bar.inactive_background": "",
+        "toolbar.background": "",
+        "tab_bar.background": "",
+        "tab.inactive_background": "",
+        "tab.active_background": "",
+        "search.match_background": "",
+        "panel.background": "",
+        "panel.focused_border": "",
+        "panel.indent_guide": "",
+        "panel.indent_guide_active": "",
+        "panel.indent_guide_hover": "",
+        "panel.overlay_background": "",
+        "pane.focused_border": "",
+        "pane_group.border": "",
+        "scrollbar.thumb.background": "",
+        "scrollbar.thumb.hover_background": "",
+        "scrollbar.thumb.border": "",
+        "scrollbar.track.background": null,
+        "scrollbar.track.border": "",
+        "editor.foreground": "",
+        "editor.background": "",
+        "editor.gutter.background": "",
+        "editor.subheader.background": "",
+        "editor.active_line.background": "",
+        "editor.highlighted_line.background": null,
+        "editor.line_number": "",
+        "editor.active_line_number": "",
+        "editor.invisible": "",
+        "editor.wrap_guide": "",
+        "editor.active_wrap_guide": "",
+        "editor.document_highlight.bracket_background": "",
+        "editor.document_highlight.read_background": "",
+        "editor.document_highlight.write_background": "",
+        "editor.indent_guide": "",
+        "editor.indent_guide_active": "",
+        "terminal.background": "",
+        "terminal.ansi.background": "",
+        "terminal.foreground": "",
+        "terminal.dim_foreground": "",
+        "terminal.bright_foreground": "",
+        "terminal.ansi.black": "",
+        "terminal.ansi.red": "",
+        "terminal.ansi.green": "",
+        "terminal.ansi.yellow": "",
+        "terminal.ansi.blue": "",
+        "terminal.ansi.magenta": "",
+        "terminal.ansi.cyan": "",
+        "terminal.ansi.white": "",
+        "terminal.ansi.bright_black": "",
+        "terminal.ansi.bright_red": "",
+        "terminal.ansi.bright_green": "",
+        "terminal.ansi.bright_yellow": "",
+        "terminal.ansi.bright_blue": "",
+        "terminal.ansi.bright_magenta": "",
+        "terminal.ansi.bright_cyan": "",
+        "terminal.ansi.bright_white": "",
+        "terminal.ansi.dim_black": "",
+        "terminal.ansi.dim_red": "",
+        "terminal.ansi.dim_green": "",
+        "terminal.ansi.dim_yellow": "",
+        "terminal.ansi.dim_blue": "",
+        "terminal.ansi.dim_magenta": "",
+        "terminal.ansi.dim_cyan": "",
+        "terminal.ansi.dim_white": "",
+        "link_text.hover": "",
+        "conflict": "",
+        "conflict.border": "",
+        "conflict.background": "",
+        "created": "",
+        "created.border": "",
+        "created.background": "",
+        "deleted": "",
+        "deleted.border": "",
+        "deleted.background": "",
+        "hidden": "",
+        "hidden.border": "",
+        "hidden.background": "",
+        "hint": "",
+        "hint.border": "",
+        "hint.background": "",
+        "ignored": "",
+        "ignored.border": "",
+        "ignored.background": "",
+        "modified": "",
+        "modified.border": "",
+        "modified.background": "",
+        "predictive": "",
+        "predictive.border": "",
+        "predictive.background": "",
+        "renamed": "",
+        "renamed.border": "",
+        "renamed.background": "",
+        "info": "",
+        "info.border": "",
+        "info.background": "",
+        "warning": "",
+        "warning.border": "",
+        "warning.background": "",
+        "error": "",
+        "error.border": "",
+        "error.background": "",
+        "success": "",
+        "success.border": "",
+        "success.background": "",
+        "unreachable": "",
+        "unreachable.border": "",
+        "unreachable.background": "",
+        "players": [
+          {
+            "cursor": "",
+            "selection": "",
+            "background": ""
+          },
+          {
+            "cursor": "",
+            "selection": "",
+            "background": ""
+          },
+          {
+            "cursor": "",
+            "selection": "",
+            "background": ""
+          },
+          {
+            "cursor": "",
+            "selection": "",
+            "background": ""
+          },
+          {
+            "cursor": "",
+            "selection": "",
+            "background": ""
+          },
+          {
+            "cursor": "",
+            "selection": "",
+            "background": ""
+          },
+          {
+            "cursor": "",
+            "selection": "",
+            "background": ""
+          },
+          {
+            "cursor": "",
+            "selection": "",
+            "background": ""
+          }
+        ],
+        "version_control.added": "",
+        "version_control.added_background": "",
+        "version_control.deleted": "",
+        "version_control.deleted_background": "",
+        "version_control.modified": "",
+        "version_control.modified_background": "",
+        "version_control.renamed": "",
+        "version_control.conflict": "",
+        "version_control.conflict_background": "",
+        "version_control.ignored": "",
+        "syntax": {
+          "variable": {
+            "color": "",
+            "font_style": null,
+            "font_weight": null
+          },
+          "variable.builtin": {
+            "color": "",
+            "font_style": null,
+            "font_weight": null
+          },
+          "variable.parameter": {
+            "color": "",
+            "font_style": null,
+            "font_weight": null
+          },
+          "variable.member": {
+            "color": "",
+            "font_style": null,
+            "font_weight": null
+          },
+          "variable.special": {
+            "color": "",
+            "font_style": "italic",
+            "font_weight": null
+          },
+          "constant": {
+            "color": "",
+            "font_style": null,
+            "font_weight": null
+          },
+          "constant.builtin": {
+            "color": "",
+            "font_style": null,
+            "font_weight": null
+          },
+          "constant.macro": {
+            "color": "",
+            "font_style": null,
+            "font_weight": null
+          },
+          "module": {
+            "color": "",
+            "font_style": "italic",
+            "font_weight": null
+          },
+          "label": {
+            "color": "",
+            "font_style": null,
+            "font_weight": null
+          },
+          "string": {
+            "color": "",
+            "font_style": null,
+            "font_weight": null
+          },
+          "string.documentation": {
+            "color": "",
+            "font_style": null,
+            "font_weight": null
+          },
+          "string.regexp": {
+            "color": "",
+            "font_style": null,
+            "font_weight": null
+          },
+          "string.escape": {
+            "color": "",
+            "font_style": null,
+            "font_weight": null
+          },
+          "string.special": {
+            "color": "",
+            "font_style": null,
+            "font_weight": null
+          },
+          "string.special.path": {
+            "color": "",
+            "font_style": null,
+            "font_weight": null
+          },
+          "string.special.symbol": {
+            "color": "",
+            "font_style": null,
+            "font_weight": null
+          },
+          "string.special.url": {
+            "color": "",
+            "font_style": "italic",
+            "font_weight": null
+          },
+          "character": {
+            "color": "",
+            "font_style": null,
+            "font_weight": null
+          },
+          "character.special": {
+            "color": "",
+            "font_style": null,
+            "font_weight": null
+          },
+          "boolean": {
+            "color": "",
+            "font_style": null,
+            "font_weight": null
+          },
+          "number": {
+            "color": "",
+            "font_style": null,
+            "font_weight": null
+          },
+          "number.float": {
+            "color": "",
+            "font_style": null,
+            "font_weight": null
+          },
+          "type": {
+            "color": "",
+            "font_style": null,
+            "font_weight": null
+          },
+          "type.builtin": {
+            "color": "",
+            "font_style": "italic",
+            "font_weight": null
+          },
+          "type.definition": {
+            "color": "",
+            "font_style": null,
+            "font_weight": null
+          },
+          "type.interface": {
+            "color": "",
+            "font_style": "italic",
+            "font_weight": null
+          },
+          "type.super": {
+            "color": "",
+            "font_style": "italic",
+            "font_weight": null
+          },
+          "attribute": {
+            "color": "",
+            "font_style": null,
+            "font_weight": null
+          },
+          "property": {
+            "color": "",
+            "font_style": null,
+            "font_weight": null
+          },
+          "function": {
+            "color": "",
+            "font_style": null,
+            "font_weight": null
+          },
+          "function.builtin": {
+            "color": "",
+            "font_style": null,
+            "font_weight": null
+          },
+          "function.call": {
+            "color": "",
+            "font_style": null,
+            "font_weight": null
+          },
+          "function.macro": {
+            "color": "",
+            "font_style": null,
+            "font_weight": null
+          },
+          "function.method": {
+            "color": "",
+            "font_style": null,
+            "font_weight": null
+          },
+          "function.method.call": {
+            "color": "",
+            "font_style": null,
+            "font_weight": null
+          },
+          "constructor": {
+            "color": "",
+            "font_style": null,
+            "font_weight": null
+          },
+          "operator": {
+            "color": "",
+            "font_style": null,
+            "font_weight": null
+          },
+          "keyword": {
+            "color": "",
+            "font_style": null,
+            "font_weight": null
+          },
+          "keyword.modifier": {
+            "color": "",
+            "font_style": null,
+            "font_weight": null
+          },
+          "keyword.type": {
+            "color": "",
+            "font_style": null,
+            "font_weight": null
+          },
+          "keyword.coroutine": {
+            "color": "",
+            "font_style": null,
+            "font_weight": null
+          },
+          "keyword.function": {
+            "color": "",
+            "font_style": null,
+            "font_weight": null
+          },
+          "keyword.operator": {
+            "color": "",
+            "font_style": null,
+            "font_weight": null
+          },
+          "keyword.import": {
+            "color": "",
+            "font_style": null,
+            "font_weight": null
+          },
+          "keyword.repeat": {
+            "color": "",
+            "font_style": null,
+            "font_weight": null
+          },
+          "keyword.return": {
+            "color": "",
+            "font_style": null,
+            "font_weight": null
+          },
+          "keyword.debug": {
+            "color": "",
+            "font_style": null,
+            "font_weight": null
+          },
+          "keyword.exception": {
+            "color": "",
+            "font_style": null,
+            "font_weight": null
+          },
+          "keyword.conditional": {
+            "color": "",
+            "font_style": null,
+            "font_weight": null
+          },
+          "keyword.conditional.ternary": {
+            "color": "",
+            "font_style": null,
+            "font_weight": null
+          },
+          "keyword.directive": {
+            "color": "",
+            "font_style": null,
+            "font_weight": null
+          },
+          "keyword.directive.define": {
+            "color": "",
+            "font_style": null,
+            "font_weight": null
+          },
+          "keyword.export": {
+            "color": "",
+            "font_style": null,
+            "font_weight": null
+          },
+          "punctuation": {
+            "color": "",
+            "font_style": null,
+            "font_weight": null
+          },
+          "punctuation.delimiter": {
+            "color": "",
+            "font_style": null,
+            "font_weight": null
+          },
+          "punctuation.bracket": {
+            "color": "",
+            "font_style": null,
+            "font_weight": null
+          },
+          "punctuation.special": {
+            "color": "",
+            "font_style": null,
+            "font_weight": null
+          },
+          "punctuation.special.symbol": {
+            "color": "",
+            "font_style": null,
+            "font_weight": null
+          },
+          "punctuation.list_marker": {
+            "color": "",
+            "font_style": null,
+            "font_weight": null
+          },
+          "comment": {
+            "color": "",
+            "font_style": "italic",
+            "font_weight": null
+          },
+          "comment.doc": {
+            "color": "",
+            "font_style": "italic",
+            "font_weight": null
+          },
+          "comment.documentation": {
+            "color": "",
+            "font_style": "italic",
+            "font_weight": null
+          },
+          "comment.error": {
+            "color": "",
+            "font_style": "italic",
+            "font_weight": null
+          },
+          "comment.warning": {
+            "color": "",
+            "font_style": "italic",
+            "font_weight": null
+          },
+          "comment.hint": {
+            "color": "",
+            "font_style": "italic",
+            "font_weight": null
+          },
+          "comment.todo": {
+            "color": "",
+            "font_style": "italic",
+            "font_weight": null
+          },
+          "comment.note": {
+            "color": "",
+            "font_style": "italic",
+            "font_weight": null
+          },
+          "diff.plus": {
+            "color": "",
+            "font_style": null,
+            "font_weight": null
+          },
+          "diff.minus": {
+            "color": "",
+            "font_style": null,
+            "font_weight": null
+          },
+          "tag": {
+            "color": "",
+            "font_style": null,
+            "font_weight": null
+          },
+          "tag.attribute": {
+            "color": "",
+            "font_style": "italic",
+            "font_weight": null
+          },
+          "tag.delimiter": {
+            "color": "",
+            "font_style": null,
+            "font_weight": null
+          },
+          "parameter": {
+            "color": "",
+            "font_style": null,
+            "font_weight": null
+          },
+          "field": {
+            "color": "",
+            "font_style": null,
+            "font_weight": null
+          },
+          "namespace": {
+            "color": "",
+            "font_style": "italic",
+            "font_weight": null
+          },
+          "float": {
+            "color": "",
+            "font_style": null,
+            "font_weight": null
+          },
+          "symbol": {
+            "color": "",
+            "font_style": null,
+            "font_weight": null
+          },
+          "string.regex": {
+            "color": "",
+            "font_style": null,
+            "font_weight": null
+          },
+          "text": {
+            "color": "",
+            "font_style": null,
+            "font_weight": null
+          },
+          "emphasis.strong": {
+            "color": "",
+            "font_style": null,
+            "font_weight": 700
+          },
+          "emphasis": {
+            "color": "",
+            "font_style": "italic",
+            "font_weight": null
+          },
+          "embedded": {
+            "color": "",
+            "font_style": null,
+            "font_weight": null
+          },
+          "text.literal": {
+            "color": "",
+            "font_style": null,
+            "font_weight": null
+          },
+          "concept": {
+            "color": "",
+            "font_style": null,
+            "font_weight": null
+          },
+          "enum": {
+            "color": "",
+            "font_style": null,
+            "font_weight": 700
+          },
+          "function.decorator": {
+            "color": "",
+            "font_style": null,
+            "font_weight": null
+          },
+          "type.class.definition": {
+            "color": "",
+            "font_style": null,
+            "font_weight": 700
+          },
+          "hint": {
+            "color": "",
+            "font_style": "italic",
+            "font_weight": null
+          },
+          "link_text": {
+            "color": "",
+            "font_style": null,
+            "font_weight": null
+          },
+          "link_uri": {
+            "color": "",
+            "font_style": "italic",
+            "font_weight": null
+          },
+          "parent": {
+            "color": "",
+            "font_style": null,
+            "font_weight": null
+          },
+          "predictive": {
+            "color": "",
+            "font_style": null,
+            "font_weight": null
+          },
+          "predoc": {
+            "color": "",
+            "font_style": null,
+            "font_weight": null
+          },
+          "primary": {
+            "color": "",
+            "font_style": null,
+            "font_weight": null
+          },
+          "tag.doctype": {
+            "color": "",
+            "font_style": null,
+            "font_weight": null
+          },
+          "string.doc": {
+            "color": "",
+            "font_style": "italic",
+            "font_weight": null
+          },
+          "title": {
+            "color": "",
+            "font_style": null,
+            "font_weight": 800
+          },
+          "variant": {
+            "color": "",
+            "font_style": null,
+            "font_weight": null
+          }
+        }
+      }
+    }
+  ]
+}
